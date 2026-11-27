@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Secrets / Environment
+.env
+.env.*
+credentials.json
+token.json
+.clasp.json
+
+# Archives / Logs / Temp
+*.zip
+*.log
+__pycache__/
+*.pyc
+update_doc.py
